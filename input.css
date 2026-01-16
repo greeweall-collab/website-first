@@ -1,0 +1,77 @@
+body{
+  
+  background-color: rgb(15, 20, 44);
+  font-family: Funnel Display, sans-serif;
+  place-items: center;
+  
+  height: 100vh;
+  display: grid;
+  
+}
+
+
+
+
+.form__input{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #e1e1e1;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  color: white;
+  background: none;
+  padding: 1.25rem;
+  transition: all 0.3s ease-in;
+}
+
+.form{
+  position: relative;
+  width: 20rem;
+  height: 3rem;
+}
+
+.form__email{
+  position: absolute;
+  left: 1rem;
+  top: 0.75rem;
+  transition: opacity 0.3s ease;
+}
+
+.form__input:not(:placeholder-shown) ~ .form__email{
+  opacity: 0;
+  pointer-events: none;
+}
+
+*,
+*::before,
+*::after{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.form__input:hover{
+  border-color: #18ffff;
+
+  .form__input:focus{
+    border-color: #18ffff;
+    box-shadow: 0 0 0 3px rgba(24, 255, 255, 0.2);
+  }
+}
+
+.form__label{
+  position: absolute;
+  left:1rem;
+  top: 0.8rem;
+  padding: 0 0.5rem;
+  color: white;
+  cursor: text;
+
+}
